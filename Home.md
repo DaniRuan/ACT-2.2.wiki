@@ -20,4 +20,7 @@ La manera en que se procesan las matrices con paralelización sería dividiéndo
 
 
 **Resultados:**
+
 Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; cuando se aplicó una matriz 3x3 casi no se distinguía la diferencia, pero con una matriz 7x7 había una gran diferencia en el desenfoque. 
+
+Únicamente se observó que el algoritmo no tiene muy buena respuesta cuando el tamaño del archivo es muy pequeño o demasiado grande, probablemente debido a los procesos, sin embargo, tiene buena escalabilidad frente al tamaño de los demás datos de entrada.
