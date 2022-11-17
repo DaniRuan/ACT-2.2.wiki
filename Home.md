@@ -25,6 +25,20 @@ La manera en que se procesan las matrices con paralelización sería dividiéndo
 
 Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; cuando se aplicó una matriz 3x3 casi no se distinguía la diferencia, pero con una matriz 7x7 había una gran diferencia en el desenfoque. 
 
+Imagen 700x700
+Ejemplo de ejecución con la comparación de imagen original vs imagen desenfocada con la matriz 7x7:
+
+![image](https://user-images.githubusercontent.com/93226207/202352980-737ec651-dd96-46cb-ba13-4e2e628a832a.png)
+
+
+Imagen 2000x2000
+Ejemplo de ejecución con la comparación de imagen original con imagen desenfocada haciendo uso de la matriz con mayor dimensión:
+
+![image](https://user-images.githubusercontent.com/93226207/202352425-bdefee02-0e38-4324-8e23-55b1853a0425.png)
+
+las demás imágenes resultantes con el diferente desenfoque que causaban matrices de diferentes tamaños se incluirán en la sección <>Code en archivos.gif (output700.gif y output2000.gif).
+
+
 **Análisis de los procesos y tiempos de ejecución**
 
 Con una imagen 700x700 la respuesta al usar más threads fue menos tiempo de ejecución, inversamente proporcional.
