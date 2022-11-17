@@ -5,7 +5,7 @@ Daniel Ruán, A01731921
 
 ## **Introducción**
 
-Este reporte describe la actividad 2.2, en la cual se usan dos diferentes imágenes y se realiza el efecto de desenfoque.
+Este reporte describe la actividad 2.2, en la cual se usan dos diferentes imágenes de diferentes tamaños y se realiza el efecto de desenfoque.
 
 En el programa se paraleliza la tarea para poder comparar el tiempo de ejecución con respecto a la tarea realizada sin el uso de threads. 
 
@@ -151,7 +151,7 @@ int main()
 ```
 ### **Resultados**
 
-Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; con una matriz más grande había una gran diferencia en el desenfoque a diferencia de emplear una pequeña como por ejemplo de 3x3, con la que casi ni se notaba la diferencia con la original. 
+Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; con una matriz más grande había una gran diferencia en el desenfoque a diferencia de emplear una pequeña como por ejemplo de 3x3, con la cual casi ni se notaba la diferencia con la imagen original. 
 
 Imagen 700x700
 Ejemplo de ejecución con la comparación de imagen original vs imagen desenfocada:
