@@ -11,16 +11,16 @@ En el programa se paraleliza la tarea para poder comparar el tiempo de ejecució
 
 El resultado será generar 2 archivos .gif con los archivos generados.
 
-## **Desarrollo:**
-El desenfoque de una imagen puede considerarse como un tipo de filtrado de imagen. La clave de una imagen borrosa es la multiplicación en la matriz de imagen para cambiar su valor y repetir la multiplicación para cada uno de los píxeles, de esta manera se vuelve borrosa y no se observan los bordes. Este filtro que desenfoca también podría considerarse como pasa bajas, ya que permite que las frecuencias bajas entren y detengan las frecuencias altas, en este caso la frecuencia significa el cambio de valor de píxel.
+## **Desarrollo**
+El desenfoque de una imagen puede considerarse como un tipo de filtrado de imagen. La clave de una imagen borrosa es la multiplicación en la matriz de imagen para cambiar su valor y repetir la multiplicación para cada uno de los píxeles, de esta manera se vuelve borrosa y no se observan los bordes. Este filtro que desenfoca también podría considerarse como pasa bajas, ya que permite que las frecuencias bajas entren y detengan las frecuencias altas, en este caso la frecuencia significa el cambio de valor de los pixeles.
 
 En el código se escogerá el tamaño del filtro dependiendo de cuanto quiera desenfocar la imagen, porque entre más grande es el tamaño, habrá un promedio de un área más grande, por lo tanto tiende a aumentar el efecto "blurring".
 
 En una imagen i x j, se hace una multiplicación de una matriz l x l para cada pixel en la matriz de la imagen. Por cada pixel que tenga la imagen, la multiplicación de matrices tendría una complejidad de tiempo general de O(n^5) donde el mejor caso es i=j=l.
 
-La manera en que se procesan las matrices con paralelización sería dividiéndolas cada una en sub-matrices.
+La manera en que se procesan las matrices con paralelización es dividiéndolas cada una en sub-matrices.
 
-**Código**
+**Código:**
 
 ```C++
 /*
@@ -149,12 +149,12 @@ int main()
 }
 
 ```
-### **Resultados:**
+### **Resultados**
 
-Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; cuando se aplicó una matriz 3x3 casi no se distinguía la diferencia, pero con una matriz 7x7 había una gran diferencia en el desenfoque. 
+Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; con una matriz más grande había una gran diferencia en el desenfoque a diferencia de emplear una pequeña como por ejemplo de 3x3, con la que casi ni se notaba la diferencia con la original. 
 
 Imagen 700x700
-Ejemplo de ejecución con la comparación de imagen original vs imagen desenfocada con la matriz 7x7:
+Ejemplo de ejecución con la comparación de imagen original vs imagen desenfocada:
 
 ![image](https://user-images.githubusercontent.com/93226207/202352980-737ec651-dd96-46cb-ba13-4e2e628a832a.png)
 
@@ -164,12 +164,12 @@ Ejemplo de ejecución con la comparación de imagen original con imagen desenfoc
 
 ![image](https://user-images.githubusercontent.com/93226207/202352425-bdefee02-0e38-4324-8e23-55b1853a0425.png)
 
-las demás imágenes resultantes con el diferente desenfoque que causaban matrices de diferentes tamaños se incluirán en la sección <>Code en archivos.gif (output700.gif y output2000.gif).
+las demás imágenes resultantes con el diferente desenfoque que causaban matrices de diferentes tamaños se incluirán en archivos.gif en la sección <>Code (output700blur.gif y output2000blur.gif).
 
 
-**Análisis de los procesos y tiempos de ejecución**
+**Análisis de los procesos y tiempos de ejecución:**
 
-Con una imagen 700x700 la respuesta al usar más threads fue menos tiempo de ejecución, inversamente proporcional.
+Con una imagen 700x700 la respuesta al usar más threads fue menos tiempo de ejecución, entonces se considera inversamente proporcional la cantidad de threads respecto al tiempo.
 
 ![image](https://user-images.githubusercontent.com/93226207/202337292-83e7666b-47d8-40af-9108-e1042a79c0e5.png)
 
