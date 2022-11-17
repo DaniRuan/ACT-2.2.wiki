@@ -12,7 +12,9 @@ En el programa se paraleliza la tarea para poder comparar el tiempo de ejecució
 El resultado será generar 2 archivos .gif con los archivos generados. Dichos gifs contienen 20 imágenes cada uno.
 
 **Desarrollo:**
-El desenfoque de una imagen puede considerarse como un tipo de filtrado de imagen. La clave de una imagen borrosa es la multiplicación en la matriz de imagen para cambiar su valor y repetir la multiplicación para cada uno de los píxeles. 
+El desenfoque de una imagen puede considerarse como un tipo de filtrado de imagen. La clave de una imagen borrosa es la multiplicación en la matriz de imagen para cambiar su valor y repetir la multiplicación para cada uno de los píxeles, de esta manera se vuelve borrosa y no se observan los bordes. Este filtro que desenfoca también podría considerarse como pasa bajas, ya que permite que las frecuencias bajas entren y detengan las frecuencias altas, en este caso la frecuencia significa el cambio de valor de píxel.
+
+En el código se escogerá el tamaño del filtro dependiendo de cuanto quiera desenfocar la imagen, porque entre más grande es el tamaño, habrá un promedio de un área más grande, por lo tanto tiende a aumentar el efecto "blurring".
 
 En una imagen i x j, se hace una multiplicación de una matriz l x l para cada pixel en la matriz de la imagen. Por cada pixel que tenga la imagen, la multiplicación de matrices tendría una complejidad de tiempo general de O(n^5) donde el mejor caso es i=j=l.
 
