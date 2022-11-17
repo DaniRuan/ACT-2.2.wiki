@@ -25,4 +25,15 @@ La manera en que se procesan las matrices con paralelización sería dividiéndo
 
 Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; cuando se aplicó una matriz 3x3 casi no se distinguía la diferencia, pero con una matriz 7x7 había una gran diferencia en el desenfoque. 
 
-Únicamente se observó que el algoritmo no tiene muy buena respuesta cuando el tamaño del archivo es muy pequeño o demasiado grande, probablemente debido a los procesos, sin embargo, tiene buena escalabilidad frente al tamaño de los demás datos de entrada.
+**Análisis de los procesos y tiempos de ejecución**
+
+Con una imagen 700x700 la respuesta al usar más threads fue menos tiempo de ejecución, inversamente proporcional.
+
+![image](https://user-images.githubusercontent.com/93226207/202337292-83e7666b-47d8-40af-9108-e1042a79c0e5.png)
+
+Con una imagen 2000x2000, aunque se necesito más tiempo para procesar la imagen, la respuesta al usar más threads también fue menos tiempo de ejecución, siendo igual inversamente proporcional.
+
+![image](https://user-images.githubusercontent.com/93226207/202337631-56a71f3b-90ed-4dfe-977a-54497b6c0985.png)
+
+
+Únicamente se observó que el algoritmo no tiene muy buena respuesta cuando el tamaño del archivo es muy pequeño o demasiado grande (menos de 200 pixeles o mayor a 3000 pixeles), probablemente debido a los procesos, sin embargo, tiene buena escalabilidad frente al tamaño de los demás datos de entrada.
