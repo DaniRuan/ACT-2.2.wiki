@@ -20,7 +20,11 @@ En una imagen i x j, se hace una multiplicación de una matriz l x l para cada p
 
 La manera en que se procesan las matrices con paralelización sería dividiéndolas cada una en sub-matrices.
 
+**Código**
 
+```C++
+
+```
 ### **Resultados:**
 
 Al probar el programa con diferentes configuraciones en las matrices con fines de comparación, se concluyó que entre mayor es la dimensión de la matriz (filtro) el desenfoque será más notorio; cuando se aplicó una matriz 3x3 casi no se distinguía la diferencia, pero con una matriz 7x7 había una gran diferencia en el desenfoque. 
